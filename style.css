@@ -4,6 +4,13 @@
   }
 
   body {
+    display: grid;
+    grid-template-columns: 1fr min(1200px, 100%) 1fr;
+    background-color: black;
+  }
+
+  .container {
+    grid-column: 2;
     height: 100vh;
     display: grid;
     grid-template-columns: 1fr 8fr;
@@ -72,6 +79,7 @@
     background-color: white;
     padding-top: 20px;
     padding-left: 20px;
+    padding-bottom: 20px;
   }
 
   .header-top {
@@ -98,14 +106,71 @@
     margin-left: 10px;
   }
 
+  .header-top > i {
+    margin-left: 120px;
+    padding-right: 20px;
+    margin-top: 2px;
+    font-size: 20px;
+  }
+
+  .header-top > .profile {
+    display: grid;
+    grid-template-columns: 40px 150px;
+  }
+
+  .header-top > .profile > img {
+    margin-top: -7px;
+    border-radius: 50%;
+    border: solid black;
+  }
+
+  .header-top > .profile > span {
+    font-weight: bold;
+    margin-top: 2px;
+    margin-left: 5px;
+  }
+
   .header-main {
     display: grid;
     grid-template-columns: 1fr 1fr;
   }
 
-  .profile {
+  .header-main > .profile {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 85px 500px;
+  }
+
+  .header-main > .profile > img {
+    height: 60px;
+    border-radius: 50%;
+    border: solid black;
+  }
+
+  .header-main > .profile > .profile-name-container {
+    margin-top: 8px;
+  }
+
+  .header-main > .profile > .profile-name-container > .profile-name {
+    font-size: 1.6em;
+    font-weight: bold;
+  }
+
+  .header-main > .action-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 20px;
+    margin-left: 40px;
+  }
+
+  .header-main > .action-buttons > button {
+    height: 35px;
+    width: 80px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    background-color: rgb(29, 161, 242);
+    margin-right: 25px;
+    font-weight: bold;
   }
 
   main {
@@ -122,17 +187,38 @@
 
   .projects {
     grid-area: projects;
+    display: grid;
   }
   
   .projects > ul {
     display: grid;
     gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin-top: 16px;
   }
 
   .project.card {
+    display: grid;
+    grid-template-rows: 4fr 1fr;
     background-color: white;
     border-left: solid orange;
     border-radius: 5px;
+    padding: 30px 20px;
+  }
+
+  .project.card > .buttons {
+    text-align: end;
+    padding-top: 10px;
+  }
+
+  .project.card > .buttons > button {
+    background-color: white;
+    width: 30px;
+    border: none;
+  }
+
+  .project.card > .buttons > button > i {
+    font-size: 20px;
   }
 
   .announcements {
@@ -142,12 +228,46 @@
   .announcements > ul {
     display: grid;
     background-color: white;
+    border-radius: 10px;
+    margin-top: 15px;
   }
 
   .announcements > ul > li {
-    padding: 20px 0px;
+    padding: 30px;
+  }
+
+  .announcements > ul > li > .first {
+    border-bottom: solid 1px rgb(216, 221, 230);
+    padding-bottom: 20px;
+    margin-bottom: -40px;
+  }
+
+  .announcements > ul > li > .second {
+    border-bottom: solid 1px rgb(216, 221, 230);
+    padding-bottom: 20px;
+    margin-bottom: -40px;
   }
 
   .trending {
+    display: grid;
     grid-area: trending;
+  }
+
+  .trending > ul {
+    display: grid;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .trending > ul > li {
+    display: grid;
+    grid-template-columns: 40px 150px;
+    padding-top: 
+  }
+
+  .trending > ul > li > img {
+    border-radius: 50%;
+    border: solid black;
   }
